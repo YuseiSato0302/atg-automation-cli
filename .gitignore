@@ -1,0 +1,16 @@
+# Python caches
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Local settings & Secrets (万が一ルートに置かれた場合用)
+config.yaml
+credentials.json
+.env
+.DS_Store
